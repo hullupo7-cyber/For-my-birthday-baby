@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="password-page">
+    <div class="web-pattern top-left"></div>
+    <div class="web-pattern top-right"></div>
+    <div class="web-pattern bottom-left"></div>
+    <div class="web-pattern bottom-right"></div>
+    <div class="floating-candy candy1"></div>
+    <div class="floating-candy candy2"></div>
+    <div class="floating-candy candy3"></div>
+    <div class="glowing-heart heart1"></div>
+    <div class="glowing-heart heart2"></div>
+    <div class="glowing-heart heart3"></div>
+    <img class="sticker spiderman" src="https://example.com/spiderman-icon.png" alt="Spiderman Sticker">
+    <img class="sticker hello-kitty" src="https://example.com/hello-kitty-icon.png" alt="Hello Kitty Sticker">
+    <img class="sticker choco-pie" src="https://example.com/choco-pie-icon.png" alt="Choco Pie Sticker">
+    <img class="sticker cake" src="https://example.com/cake-icon.png" alt="Cake Sticker">
+    <img class="sticker kitkat" src="https://example.com/kitkat-icon.png" alt="Kit Kat Sticker">
+    <img class="sticker heart-extra" src="https://example.com/heart-icon.png" alt="Heart Sticker">
+    <img class="sticker game-controller" src="https://example.com/controller-icon.png" alt="Game Controller Sticker">
+    <img class="sticker game-joystick" src="https://example.com/joystick-icon.png" alt="Joystick Sticker">
+    <div class="container">
+        <h1>guess whats today</h1>
+        <div class="pin-display" id="pin-display">****</div>
+        <div class="keypad">
+            <button class="key" data-value="1">1</button>
+            <button class="key" data-value="2">2</button>
+            <button class="key" data-value="3">3</button>
+            <button class="key" data-value="4">4</button>
+            <button class="key" data-value="5">5</button>
+            <button class="key" data-value="6">6</button>
+            <button class="key" data-value="7">7</button>
+            <button class="key" data-value="8">8</button>
+            <button class="key" data-value="9">9</button>
+            <button class="key clear" id="clear">Clear</button>
+            <button class="key" data-value="0">0</button>
+            <button class="key submit" id="submit-btn">Enter</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="music-page">
+    <div class="web-line line1"></div>
+    <div class="web-line line2"></div>
+    <div class="animated-heart heart1"></div>
+    <div class="animated-heart heart2"></div>
+    <div class="candy-icon icon1"></div>
+    <div class="candy-icon icon2"></div>
+    <img class="sticker spiderman" src="https://example.com/spiderman-icon.png" alt="Spiderman Sticker">
+    <img class="sticker hello-kitty" src="https://example.com/hello-kitty-icon.png" alt="Hello Kitty Sticker">
+    <img class="sticker choco-pie" src="https://example.com/choco-pie-icon.png" alt="Choco Pie Sticker">
+    <img class="sticker cake" src="https://example.com/cake-icon.png" alt="Cake Sticker">
+    <img class="sticker kitkat" src="https://example.com/kitkat-icon.png" alt="Kit Kat Sticker">
+    <img class="sticker heart-extra" src="https://example.com/heart-icon.png" alt="Heart Sticker">
+    <img class="sticker game-controller" src="https://example.com/controller-icon.png" alt="Game Controller Sticker">
+    <img class="sticker game-joystick" src="https://example.com/joystick-icon.png" alt="Joystick Sticker">
+    <div class="container">
+        <h2>song that reminds me of you</h2>
+        <div class="spotify-container">
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3bCIiDZn3wpwRWYdKvnSdW?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4Tkb7zsDmsawB7S5TpKQV1?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0ojpEubhy4JNeVftmVuiN7?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <button class="next-btn" onclick="window.location.href='timer.html'">Next</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="timer-page">
+    <div class="web-pattern top-left"></div>
+    <div class="web-pattern top-right"></div>
+    <div class="web-pattern bottom-left"></div>
+    <div class="web-pattern bottom-right"></div>
+    <div class="floating-candy candy1"></div>
+    <div class="floating-candy candy2"></div>
+    <div class="floating-candy candy3"></div>
+    <img class="sticker spiderman" src="https://example.com/spiderman-icon.png" alt="Spiderman Sticker">
+    <img class="sticker hello-kitty" src="https://example.com/hello-kitty-icon.png" alt="Hello Kitty Sticker">
+    <img class="sticker choco-pie" src="https://example.com/choco-pie-icon.png" alt="Choco Pie Sticker">
+    <img class="sticker cake" src="https://example.com/cake-icon.png" alt="Cake Sticker">
+    <img class="sticker kitkat" src="https://example.com/kitkat-icon.png" alt="Kit Kat Sticker">
+    <img class="sticker heart-extra" src="https://example.com/heart-icon.png" alt="Heart Sticker">
+    <img class="sticker game-controller" src="https://example.com/controller-icon.png" alt="Game Controller Sticker">
+    <img class="sticker game-joystick" src="https://example.com/joystick-icon.png" alt="Joystick Sticker">
+    <div class="container">
+        <h2>how much older you getting</h2>
+        <div class="timer">
+            <div class="timer-section">
+                <span id="days">00</span>
+                <p>Days</p>
+            </div>
+            <div class="timer-section">
+                <span id="minutes">00</span>
+                <p>Minutes</p>
+            </div>
+            <div class="timer-section">
+                <span id="seconds">00</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+        <button class="next-btn" onclick="window.location.href='letter.html'">Next</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locked Letter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="letter-page">
+    <div class="web-pattern top-left"></div>
+    <div class="web-pattern top-right"></div>
+    <div class="web-pattern bottom-left"></div>
+    <div class="web-pattern bottom-right"></div>
+    <div class="floating-candy candy1"></div>
+    <div class="floating-candy candy2"></div>
+    <div class="floating-candy candy3"></div>
+    <img class="sticker spiderman" src="https://example.com/spiderman-icon.png" alt="Spiderman Sticker">
+    <img class="sticker hello-kitty" src="https://example.com/hello-kitty-icon.png" alt="Hello Kitty Sticker">
+    <img class="sticker choco-pie" src="https://example.com/choco-pie-icon.png" alt="Choco Pie Sticker">
+    <img class="sticker cake" src="https://example.com/cake-icon.png" alt="Cake Sticker">
+    <img class="sticker kitkat" src="https://example.com/kitkat-icon.png" alt="Kit Kat Sticker">
+    <img class="sticker heart-extra" src="https://example.com/heart-icon.png" alt="Heart Sticker">
+    <img class="sticker game-controller" src="https://example.com/controller-icon.png" alt="Game Controller Sticker">
+    <img class="sticker game-joystick" src="https://example.com/joystick-icon.png" alt="Joystick Sticker">
+    <div class="container">
+        <div class="lock-icon" id="lock">
+            <span class="lock-text">pratik and roshni</span>
+        </div>
+        <div class="letter hidden" id="letter">
+            <p class="reveal-text">you and me</p>
+            <p>you this day your birthday and me feeling way too happy and excited about it for no proper reason happy birthday to the love of my life pratik i hope you know how special today feels to me just because it’s yours may this year be kind to you and apki health achi rahe and i hope this year gives you strength and every goal you aimin for i hope you succeed in everything and god blesses you with prosperity and i just want to you to know i'm so proud of how you are doing and how good of a man you are i hope this year gives you reasons to smile a lot i’m really glad you exist and even more glad that you’re you and i love you the most and most and very very very much i love you my love</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
